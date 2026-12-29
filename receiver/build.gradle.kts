@@ -5,7 +5,11 @@ plugins {
 
 android {
   namespace = "io.github.lumpilabs.beamline.receiver"
-  compileSdk = 37
+  compileSdk {
+    version = release(37) {
+      minorApiLevel = 2
+    }
+  }
 
   defaultConfig {
     applicationId = "io.github.lumpilabs.beamline.receiver"
