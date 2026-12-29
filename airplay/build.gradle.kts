@@ -4,7 +4,11 @@ plugins {
 
 android {
   namespace = "io.github.lumpilabs.beamline.airplay"
-  compileSdk = 37
+  compileSdk {
+    version = release(37) {
+      minorApiLevel = 2
+    }
+  }
   // Pinned so CI and every developer build the native code with the same toolchain; the
   // workflow installs exactly these.
   ndkVersion = "30.0.16248370"

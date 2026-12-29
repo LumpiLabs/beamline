@@ -25,7 +25,7 @@ Security problems go to [SECURITY.md](SECURITY.md), not to public issues.
 
 ## Building and testing
 
-You need JDK 21 and the Android SDK (platform 37). The [README](README.md#building) has
+You need JDK 21 and the Android SDK (platform 37.2). The [README](README.md#building) has
 the details.
 
 ```bash

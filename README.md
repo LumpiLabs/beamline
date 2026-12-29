@@ -42,7 +42,7 @@ Beamline, because Google only allows certified devices there.
 
 ## Building
 
-You need JDK 21 and the Android SDK (platform 37, build tools 37.0.0). Put the SDK
+You need JDK 21 and the Android SDK (platform 37.2, build tools 37.0.0). Put the SDK
 path in `local.properties` (`sdk.dir=...`) or set `ANDROID_HOME`.
 
 ```bash
